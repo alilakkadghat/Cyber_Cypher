@@ -2,8 +2,7 @@
 
 **Cyber Cypher** is an intelligent Payment Operations Agent designed to monitor, analyze, and optimize payment transactions in real-time. Powered by **Google's Gemini 2.0 Flash**, it autonomously detects anomalies, provides reasoning for payment failures, and visualizes network health through a futuristic, high-performance dashboard.
 
-![Dashboard Preview](./frontend/public/dashboard-preview.png)
-*(Note: Add a screenshot of the dashboard here if available)*
+![Dashboard Preview]<img width="1525" height="929" alt="image" src="https://github.com/user-attachments/assets/c750d836-131b-49ce-ac73-a7524e5901a9" />
 
 ## 🚀 Features
 
@@ -99,6 +98,3 @@ The frontend will start at `http://localhost:3000`.
 
 Contributions are welcome! Please fork the repository and submit a pull request.
 
-## 📄 License
-
-This project is licensed under the MIT License.
