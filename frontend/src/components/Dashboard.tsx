@@ -19,7 +19,9 @@ export default function Dashboard({ hero }: DashboardProps) {
     const chartDataRef = useRef<any[]>([]); // Ref to keep track without dependency loops
 
     useEffect(() => {
-        const ws = new WebSocket('ws://localhost:8000/ws');
+        // Use env var or default to localhost
+        const wsUrl = process.env.NEXT_PUBLIC_WS_URL || 'ws://localhost:8000/ws';
+        const ws = new WebSocket(wsUrl);
 
         ws.onopen = () => {
             console.log('Connected to Payment Agent Brain');

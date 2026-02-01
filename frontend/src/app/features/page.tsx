@@ -134,7 +134,8 @@ export default function FeaturesDashboard() {
 
     // WebSocket
     useEffect(() => {
-        const ws = new WebSocket("ws://localhost:8000/ws");
+        const wsUrl = process.env.NEXT_PUBLIC_WS_URL || "ws://localhost:8000/ws";
+        const ws = new WebSocket(wsUrl);
 
         ws.onopen = () => setConnected(true);
         ws.onclose = () => setConnected(false);
